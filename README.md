@@ -40,6 +40,16 @@ Ouch, I'm really sorry. Let me know how it can be improved.
 
 Run with `node test.js`
 
+### Benchmark
+
+| Test | Result |
+| --- | --- |
+| (add 1 2) | 474,712 ops/sec ±0.88% (84 runs sampled) |
+| (add 2 (subtract 4 1)) | 356,879 ops/sec ±0.88% (92 runs sampled) |
+| (subtract (add 0 1) 4) | 335,889 ops/sec ±4.21% (78 runs sampled) |
+| (subtract (add 0 1) (pow 5 2)) | 290,424 ops/sec ±0.85% (90 runs sampled) |
+| (subtract (add 0 1) (pow 5 (add 1 1))) | 241,756 ops/sec ±0.97% (93 runs sampled) |
+
 ---
 
 [![cc-by-4.0](https://licensebuttons.net/l/by/4.0/80x15.png)](http://creativecommons.org/licenses/by/4.0/)
